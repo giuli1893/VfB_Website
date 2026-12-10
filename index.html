@@ -1,0 +1,58 @@
+<!DOCTYPE html> 
+<html>
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Webside</title>
+    </head>
+    <body>
+    <div class="design-stage">
+        <link href="test.css" rel="stylesheet">
+      <h2 class="VfB"> <a href="https://www.vfb.de/">VfB Stuttgart</a></h2>
+
+      <h5 class="Brustring">
+          .
+      </h5>
+      <h4 class="Rücken-Nummer">26</h4>
+
+      <h2 class="Name"><strong>Giulian</strong></h2>
+      <h1 class="NextSite"> <a href="Vorne.html"><img src="https://th.bing.com/th/id/OIP.pnaqwQg69jqn7D_EmsfcOgHaHa?w=194&h=185&c=7&r=0&o=7&pid=1.7&rm=3" alt="Hinten"></a></h1>
+      <form action="Login.html ">
+        <input type="submit"
+        value="Login"
+        id="Login">
+      </form>
+
+      <P class="P">.....  </P>
+    
+    </div>
+    <script>
+(function () {
+    var stage = document.querySelector('.design-stage');
+    var DESIGN_WIDTH = 1920;
+    var DESIGN_HEIGHT = 768;
+
+    function fitTabletCanvas() {
+        var width = window.innerWidth;
+        var height = window.innerHeight;
+
+        /* Keep PC rendering at its original 1:1 size. */
+        if (width >= 1400) {
+            stage.style.transform = 'none';
+            return;
+        }
+
+        /* On tablet/phone, scale the entire original layout uniformly.
+           This preserves all positions, proportions, fonts and controls. */
+        var scale = Math.min(width / DESIGN_WIDTH, height / DESIGN_HEIGHT);
+        var offsetX = (width - DESIGN_WIDTH * scale) / 2;
+        var offsetY = (height - DESIGN_HEIGHT * scale) / 2;
+        stage.style.transform = 'translate(' + offsetX + 'px, ' + offsetY + 'px) scale(' + scale + ')';
+    }
+
+    window.addEventListener('resize', fitTabletCanvas);
+    window.addEventListener('orientationchange', fitTabletCanvas);
+    fitTabletCanvas();
+}());
+</script>
+</body>
+</html>

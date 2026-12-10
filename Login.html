@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Login Page</title>
+    </head>
+    <body>
+    <div class="design-stage">
+        
+    
+    <link href="test.css" rel="stylesheet">
+    <form action="index.html">
+        <input type="password"
+        minlength="8"
+        maxlength="16"
+        id="PW"
+        name="PW"
+        placeholder="password"
+        required>
+        <input type="email"
+         id="EM"
+         placeholder="Email adress"
+         required>
+
+        <input id="LI" type="submit" value="Login">
+    </form>
+
+    <h5 class="Brustring3">
+          .
+      </h5>
+        <img class="VfBLogo2" src="https://cdn.freebiesupply.com/logos/large/2x/vfb-stuttgart-logo-png-transparent.png" alt="logo12">
+         <img class="Stern" src="https://img.magnific.com/vektoren-kostenlos/3d-metallstern-isoliert_1308-115283.jpg"
+         alt="Stern">
+
+         <h6 class="LG2">Login</h6>
+    
+    </div>
+    <script>
+(function () {
+    var stage = document.querySelector('.design-stage');
+    var DESIGN_WIDTH = 1920;
+    var DESIGN_HEIGHT = 768;
+
+    function fitTabletCanvas() {
+        var width = window.innerWidth;
+        var height = window.innerHeight;
+
+        /* Keep PC rendering at its original 1:1 size. */
+        if (width >= 1400) {
+            stage.style.transform = 'none';
+            return;
+        }
+
+        /* On tablet/phone, scale the entire original layout uniformly.
+           This preserves all positions, proportions, fonts and controls. */
+        var scale = Math.min(width / DESIGN_WIDTH, height / DESIGN_HEIGHT);
+        var offsetX = (width - DESIGN_WIDTH * scale) / 2;
+        var offsetY = (height - DESIGN_HEIGHT * scale) / 2;
+        stage.style.transform = 'translate(' + offsetX + 'px, ' + offsetY + 'px) scale(' + scale + ')';
+    }
+
+    window.addEventListener('resize', fitTabletCanvas);
+    window.addEventListener('orientationchange', fitTabletCanvas);
+    fitTabletCanvas();
+}());
+</script>
+</body>
+</html>
