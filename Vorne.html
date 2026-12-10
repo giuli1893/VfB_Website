@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+   <html>
+   <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>Vorne</title>
+    </head>
+<body>
+    <div class="design-stage">
+<link href="test.css" rel="stylesheet">
+
+
+<h5 class="Brustring2">.</h5>
+    <h6 class="Jako">JAKO</h6>
+
+    <img class="VfBLogo" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-rskYWysUm7251web75iGs8O98rtiezJxM3lrR8tmfw&s=10" alt="VfB Logo">
+   
+    <h5 class="Sponsor2">LB</h5>
+
+    <h5 class="Sponsor3">BW</h5>
+
+    <h5 class="sponsor4">_</h5>
+
+    <h5 class="sponsor5">_</h5>
+
+    <h5 class="sponsor6">_</h5>
+
+    <h1 class="Back"> <a href="index.html"><img src="https://th.bing.com/th/id/OIP.pnaqwQg69jqn7D_EmsfcOgHaHa?w=194&h=185&c=7&r=0&o=7&pid=1.7&rm=3" alt="Hinten"></a></h1>
+    
+    <img class="Stern2" src="https://img.magnific.com/vektoren-kostenlos/3d-metallstern-isoliert_1308-115283.jpg"
+    alt="Stern">
+    </div>
+
+<script>
+(function () {
+    var stage = document.querySelector(".design-stage");
+    var designWidth = 1920;
+    var designHeight = 864;
+
+    function fitOriginalDesign() {
+        /* Keep the original fixed positions. Scale the full canvas independently
+           in X and Y so it fills the available viewport without cropping. */
+        var scaleX = window.innerWidth / designWidth;
+        var scaleY = window.innerHeight / designHeight;
+        stage.style.transform = "scale(" + scaleX + ", " + scaleY + ")";
+    }
+
+    window.addEventListener("resize", fitOriginalDesign);
+    window.addEventListener("orientationchange", fitOriginalDesign);
+    fitOriginalDesign();
+}());
+</script>
+</body>
+</html>
