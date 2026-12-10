@@ -170,7 +170,7 @@
 #EM {
     position: absolute;
     top: 370px;
-    left: 910px;
+    left: 910 px !important;
     color: white;
     background-color: red;
     font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
