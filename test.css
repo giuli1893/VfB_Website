@@ -160,7 +160,7 @@
 #PW {
     position: absolute;
     top: 400px;
-    left: 850px;
+    left: 910px;
     color: white;
     background-color: red;
     font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
@@ -170,7 +170,7 @@
 #EM {
     position: absolute;
     top: 370px;
-    left: 850px;
+    left: 910px;
     color: white;
     background-color: red;
     font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
@@ -181,7 +181,7 @@
 #LI {
     position: absolute;
     top: 430px;
-    left: 850px;
+    left: 910px;
     background-color: red;
     color: white;
     font-family: 'VfBFont', Arial, sans-serif;
