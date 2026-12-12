@@ -167,6 +167,7 @@
     border: solid white;
     height: 22px;
     width: 160px;
+    font-weight: bold;
 }
 
 #EM {
@@ -179,7 +180,7 @@
     border: solid white;
     height: 22px;
     width: 160px;
-   
+    font-weight: bold;
 }
 
 #LI {
@@ -196,6 +197,7 @@
     height: 30px;
     width: 70px;
     font-size: larger;
+    font-weight: bold;
 
 }
 
