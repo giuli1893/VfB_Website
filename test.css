@@ -165,22 +165,26 @@
     background-color: red;
     font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
     border: solid white;
+    height: 22px;
+    width: 160px;
 }
 
 #EM {
     position: absolute;
-    top: 370px;
+    top: 360px;
     left: 850px;
     color: white;
     background-color: red;
     font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
     border: solid white;
+    height: 22px;
+    width: 160px;
    
 }
 
 #LI {
     position: absolute;
-    top: 430px;
+    top: 440px;
     left: 850px;
     background-color: red;
     color: white;
@@ -189,6 +193,10 @@
     background-color: red;
     font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
     border: solid white;
+    height: 30px;
+    width: 70px;
+    font-size: larger;
+
 }
 
 #LI:hover {
@@ -279,7 +287,7 @@ input::placeholder {
     position: absolute;
     text-align: center;
     top: -150px;
-    left: 815px;
+    left: 835px;
     font-size: 70px;
     font-family: 'VfBFont', Arial, sans-serif;
     color: red;
