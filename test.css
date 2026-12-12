@@ -167,7 +167,6 @@
     border: solid white;
     height: 22px;
     width: 160px;
-    font-size: larger;
 }
 
 #EM {
@@ -180,7 +179,6 @@
     border: solid white;
     height: 22px;
     width: 160px;
-    font-size: larger;
    
 }
 
@@ -305,4 +303,15 @@ body { margin: 0; background: #fff; }
     width: 1920px;
     height: 900px;
     transform-origin: top left;
+}
+
+/* Login controls: consistent typography across desktop, iPad and mobile browsers.
+   Existing layout, colors, sizes and positions are kept. */
+#PW, #EM, #LI {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif !important;
+    font-size: 19.2px !important;
+    -webkit-text-size-adjust: 100%;
+    text-size-adjust: 100%;
+    -webkit-appearance: none;
+    appearance: none;
 }
