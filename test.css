@@ -214,6 +214,7 @@
     top: 10px;
     border: solid red;
     left: 1670px;
+    border: solid black;
 }
 
 #TD:hover {
@@ -262,6 +263,7 @@
     top: 10px;
     border: solid red;
     left: 1780px;
+    border: solid black;
 }
 
 input::placeholder {
