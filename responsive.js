@@ -7,7 +7,7 @@
     // The existing design uses fixed CSS coordinates across a 1920 x 768 canvas.
     // Desktop layout remains unscaled. Tablets and smaller screens get one uniform scale.
     var DESIGN_WIDTH = 1920;
-    var DESIGN_HEIGHT = 870;
+    var DESIGN_HEIGHT = 940;
     var isIPad = /iPad/i.test(navigator.userAgent) ||
         (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
     var isAndroidTablet = /Android/i.test(navigator.userAgent) && !/Mobile/i.test(navigator.userAgent);
